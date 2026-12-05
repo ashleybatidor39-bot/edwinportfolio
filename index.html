@@ -1,0 +1,436 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edwin C. Batidor| Personal Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0d0d0d;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #151515;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 2px solid #e50914;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #e50914;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #e50914;
+        }
+
+        section {
+            padding: 85px 10%;
+        }
+
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .hero-content {
+            max-width: 600px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin: 10px 0;
+        }
+
+        .hero h1 span {
+            color: #e50914;
+        }
+
+        .hero h3 {
+            color: #bbbbbb;
+            font-size: 23px;
+        }
+
+        .hero p {
+            color: #cccccc;
+            margin: 20px 0;
+        }
+
+        .profile {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid #e50914;
+            box-shadow: 0 0 30px #e5091470;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #e50914;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: white;
+            color: #e50914;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 35px;
+            margin-bottom: 40px;
+        }
+
+        .section-title span {
+            color: #e50914;
+        }
+
+        .about {
+            background: #171717;
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 800px;
+            margin: auto;
+            color: #cccccc;
+            font-size: 17px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #191919;
+            padding: 30px;
+            border-radius: 10px;
+            border-bottom: 4px solid #e50914;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            background: #242424;
+        }
+
+        .card h3 {
+            color: #e50914;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #cccccc;
+        }
+
+        .education {
+            background: #171717;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            color: #cccccc;
+            margin: 12px;
+        }
+
+        footer {
+            background: #151515;
+            text-align: center;
+            padding: 20px;
+            color: #aaaaaa;
+            border-top: 2px solid #e50914;
+        }
+
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 7px;
+                font-size: 12px;
+            }
+
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .profile {
+                width: 220px;
+                height: 220px;
+            }
+
+            section {
+                padding: 65px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <div class="logo">EDWIN C. BATIDOR</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME / PROFILE -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <h3>Hello! Welcome to my Portfolio</h3>
+
+        <h1>I'm <span>Edwin C. Batidor</span></h1>
+
+        <h3>Student | Future Professional</h3>
+
+        <p>
+            Welcome to my personal portfolio website.
+            I am a dedicated and motivated student who
+            believes in continuous learning, personal
+            development, and achieving success through
+            hard work and determination.
+        </p>
+
+        <a href="#about" class="btn">Discover More</a>
+    </div>
+
+    <div>
+        <img src="profile.jpg"
+             alt="Edwin's Profile Picture"
+             class="profile">
+    </div>
+
+</section>
+
+<!-- ABOUT ME -->
+<section class="about" id="about">
+
+    <h2 class="section-title">About <span>Me</span></h2>
+
+    <p>
+        My name is Edwin C. Batidor. I am a student who is passionate
+        about learning new things and improving my skills.
+        I consider myself hardworking, responsible, and
+        willing to face challenges that will help me grow
+        as an individual.
+
+        <br><br>
+
+        I created this portfolio to introduce myself,
+        showcase my abilities, present my educational
+        background, and share some of my projects.
+        My goal is to gain more knowledge, develop my
+        confidence, and prepare myself for future
+        opportunities.
+    </p>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+
+    <h2 class="section-title">My <span>Skills</span></h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Communication</h3>
+            <p>
+                Able to communicate ideas and work
+                effectively with other people.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Teamwork</h3>
+            <p>
+                Willing to cooperate, share ideas,
+                and contribute to group activities.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Problem Solving</h3>
+            <p>
+                Capable of analyzing situations and
+                finding practical solutions.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Computer Skills</h3>
+            <p>
+                Knowledge of basic computer operations,
+                internet research, and digital tools.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EDUCATION -->
+<section class="education" id="education">
+
+    <h2 class="section-title">My <span>Education</span></h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Elementary</h3>
+            <p>
+                Completed my elementary education and
+                developed the foundation of my learning.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Junior High School</h3>
+            <p>
+                Continued developing my academic knowledge,
+                discipline, and personal abilities.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Senior High School</h3>
+            <p>
+                Gained additional knowledge and prepared
+                myself for higher education.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>College</h3>
+            <p>
+                Currently pursuing higher education and
+                developing the skills needed for my
+                future career.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+
+    <h2 class="section-title">My <span>Projects</span></h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                A personal website created using HTML
+                and CSS to showcase my profile, skills,
+                education, and achievements.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Academic Activities</h3>
+            <p>
+                School activities and assignments that
+                helped improve my knowledge, creativity,
+                and critical thinking.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Future Projects</h3>
+            <p>
+                I look forward to creating more projects
+                that will help me improve my technical
+                knowledge and abilities.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Contact <span>Me</span></h2>
+
+    <p>Thank you for visiting my personal portfolio!</p>
+
+    <p>Email: edwinbatidor@example.com</p>
+
+    <p>Location: Landing Catarman, Liloan, Cebu</p>
+
+    <a href="mailto:your-email@example.com" class="btn">
+        Send Me an Email
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Edwin's Personal Portfolio. All Rights Reserved.</p>
+    <p>Designed with HTML and CSS.</p>
+</footer>
+
+</body>
+</html>
